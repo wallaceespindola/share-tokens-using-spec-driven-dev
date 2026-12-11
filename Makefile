@@ -21,6 +21,7 @@ links: ## Check relative links between Markdown files (offline)
 slides: ## Export the Marp deck to PDF (Speaker Deck) and PPTX
 	npx -y @marp-team/marp-cli $(DECK) --pdf --allow-local-files -o docs/presentations/share-copilot-capacity.pdf
 	npx -y @marp-team/marp-cli $(DECK) --pptx --allow-local-files -o docs/presentations/share-copilot-capacity-marp.pptx
+	uv run -q --with python-pptx --with pillow docs/presentations/build_pptx.py
 
 check: lint links ## Run all checks
 
