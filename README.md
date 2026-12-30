@@ -71,6 +71,7 @@ The full process, including what to delegate, the definition of ready, credit-sa
 | `docs/backlog/` | Task specs, one file per task (see `TASK-042` as an example) |
 | `docs/specs/` | Feature design documents referenced by tasks |
 | `docs/ARCHITECTURE.md`, `docs/CODING_GUIDE.md`, `docs/TESTING_GUIDE.md` | Example team standards that tasks point to |
+| [`docs/glossary.md`](docs/glossary.md) | Acronyms used in the docs, articles and slides |
 | `.github/copilot-instructions.md` | Context Copilot loads on every request |
 | `.github/prompts/implement-task.prompt.md` | The prompt a delegate runs to implement a task |
 

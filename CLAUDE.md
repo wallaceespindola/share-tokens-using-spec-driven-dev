@@ -14,6 +14,7 @@ Work here means editing `.md` files and `.puml` / `.mmd` diagram sources. Do not
 - `docs/backlog/`: task specs, `TASK-NNN-short-slug.md` (TASK-042 is the worked example).
 - `docs/specs/`: feature designs that tasks reference. `docs/ARCHITECTURE.md`, `CODING_GUIDE.md`, `TESTING_GUIDE.md` are example team standards.
 - `docs/articles/<platform>/`: `article.md`, `banner.png`, `diagrams/`. Each platform takes a different angle and title on the same theme.
+- `docs/glossary.md`: one row per acronym. Update it when a file adds one.
 - `docs/presentations/`: Marp `slides.md`, exported PPTX/PDF, Google Slides notes.
 - `.github/copilot-instructions.md`, `.github/prompts/implement-task.prompt.md`: the Copilot assets the PRD describes.
 
