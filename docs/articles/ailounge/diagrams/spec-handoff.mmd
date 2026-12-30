@@ -1,0 +1,10 @@
+flowchart LR
+  W["Owner writes<br/>TASK.md"] --> R{"Quick review:<br/>is it clear?"}
+  R -->|no| W
+  R -->|yes| D["Delegate runs<br/>the agent"] --> V{"Owner checks<br/>the result"}
+  V -->|"wrong: fix the file first"| W
+  V -->|good| P["Owner opens<br/>the PR"]
+  classDef hot fill:#ff7a4d,stroke:#c2451a,color:#1a1a1a
+  classDef cool fill:#dbeafe,stroke:#3b82f6,color:#1a1a1a
+  class R,V hot
+  class W,D,P cool
