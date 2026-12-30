@@ -5,7 +5,8 @@ Title: Out of AI credits? Hand over a spec, not your login
 Spaces (max 4): AI Adoption, AI Engineering, Agents
 Tags: Spec-driven development, GitHub Copilot, Developer productivity
 Cover: banner.jpg (first image, 1600x900); second image: diagrams/spec-handoff.png
-Status: draft, not posted
+Live: https://ai.lounge.ai/p/out-of-ai-credits-hand-over-a-spec-not-your-login-dec-30-2026
+Published: 2026-12-30
 -->
 
 # Out of AI credits? Hand over a spec, not your login

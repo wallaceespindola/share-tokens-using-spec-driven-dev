@@ -18,7 +18,7 @@ Those leftover credits are capacity the company has already paid for. As a tech 
 
 ## The problem leaders see
 
-Copilot capacity is assigned per person. [GitHub's billing docs](https://docs.github.com/en/billing/concepts/product-billing/github-copilot-licenses) put it plainly: "A seat is a license for one user." Since June 2026, [every Copilot plan comes with a monthly allotment of GitHub AI Credits](https://github.blog/changelog/2026/04/27/github-copilot-is-moving-to-usage-based-billing/), and usage is charged against it. When each limit belongs to one user, the credits a colleague didn't use do nothing for the developer who ran out early, and nothing for the one without a seat.
+Copilot capacity is assigned per person. [GitHub's billing docs](https://docs.github.com/en/billing/concepts/product-billing/github-copilot-licenses) put it plainly: "A seat is a license for one user." Since June 2026, [every Copilot plan comes with a monthly allotment of GitHub AI Credits](https://github.blog/news-insights/company-news/github-copilot-is-moving-to-usage-based-billing/), and usage is charged against it. When each limit belongs to one user, the credits a colleague didn't use do nothing for the developer who ran out early, and nothing for the one without a seat.
 
 The usual workarounds all have a cost:
 
